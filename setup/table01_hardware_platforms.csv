@@ -1,0 +1,7 @@
+Item,Laptop,Phone
+Device model,Microsoft Surface Laptop for Business (7th Edition),Samsung Galaxy S25 (SM-S931N)
+Processor/SoC,Intel Core Ultra 7 268V,Snapdragon 8 Elite for Galaxy
+Memory,32 GB LPDDR5X,12 GB LPDDR5X
+Operating system,Windows 11 25H2,Android 16 and 17
+Energy telemetry,CPU Package power (LibreHardwareMonitor),Battery current and voltage (BatteryManager)
+Power state,Plugged in,Unplugged

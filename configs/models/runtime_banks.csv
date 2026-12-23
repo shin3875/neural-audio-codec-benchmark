@@ -1,0 +1,11 @@
+codec,file,inputs,codebooks,frames,seed,hop_samples
+dac,dac_16khz_seg1s_seed42.npz,288,12,50,42,320
+dac,dac_24khz_seg1s_seed42.npz,288,32,75,42,320
+dac,dac_44khz_seg1s_seed42.npz,288,9,87,42,512
+encodec,encodec_codes_24khz_seg1s_seed42.npz,32,32,75,42,320
+encodec,encodec_codes_48khz_seg1s_seed42.npz,32,16,150,42,320
+hilcodec,hilcodec_hil_music_24khz_seg1s_seed42.npz,32,12,75,42,320
+hilcodec,hilcodec_hil_speech_24khz_seg1s_seed42.npz,32,12,75,42,320
+snac,snac_codes_24khz_seg1s_seed42.npz,32,3,48,42,512
+snac,snac_codes_32khz_seg1s_seed42.npz,32,4,96,42,384
+snac,snac_codes_44khz_seg1s_seed42.npz,32,4,128,42,384

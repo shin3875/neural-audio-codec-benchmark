@@ -1,0 +1,16 @@
+condition,qnn_events_per_call,cpu_events_per_call
+MSN4,1,0
+MD4,1,0
+ME2,21,48
+SD6,1,0
+SE6,5,8
+SH3,1,0
+ME8,21,48
+ME16,21,48
+SD3,1,0
+SE3,5,8
+SH6,1,0
+SD12,1,0
+SE12,5,8
+SD24,1,0
+SE24,6,9

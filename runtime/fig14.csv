@@ -1,0 +1,9 @@
+codec_family,stack,n_instances,fallback_percent,display
+snac,laptop_openvino_gpu_fp16,11,98.20096733333332,98%
+snac,laptop_openvino_gpu_fp32,11,1.1262496666666666,1%
+hilcodec,laptop_openvino_gpu_fp16,7,20.833081333333336,21%
+hilcodec,laptop_openvino_gpu_fp32,7,0.159417,0%
+encodec,laptop_openvino_gpu_fp16,9,8.000813666666668,8%
+encodec,laptop_openvino_gpu_fp32,9,3.2422160000000004,3%
+dac,laptop_openvino_gpu_fp16,14,47.357870000000005,47%
+dac,laptop_openvino_gpu_fp32,14,0.07909950000000002,0%

@@ -1,0 +1,5 @@
+device,stack,bits,exponent,negative_zero_result,positive_zero_failures
+S25,legacy,16,2,-4.0,0
+S25,matched,16,2,-4.0,0
+Y700,legacy,16,2,-4.0,0
+Y700,matched,16,2,-4.0,0

@@ -1,0 +1,11 @@
+Platform,Codec type,Runtime path,Use in this study
+Laptop,Neural,ONNX Runtime CPU EP,Included
+Laptop,Neural,"ONNX Runtime DirectML EP, GPU-targeted",Excluded
+Laptop,Neural,OpenVINO CPU plugin,Included
+Laptop,Neural,OpenVINO GPU plugin,Included; mixed execution reported when observed
+Laptop,Neural,OpenVINO NPU plugin,Included
+Laptop,Conventional,FFmpeg via PyAV (AAC-LC) and libopus via opuslib (Opus),Included
+Phone,Neural,ONNX Runtime XNNPACK EP or CPU EP,CPU comparison
+Phone,Neural,"ONNX Runtime QNN EP, GPU backend",Excluded
+Phone,Neural,"ONNX Runtime QNN EP, HTP backend",Main comparison
+Phone,Conventional,Android MediaCodec software decoders,Included

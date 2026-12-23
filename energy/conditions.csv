@@ -1,0 +1,53 @@
+platform,condition,domain,codec,cb,hz,nominal_kbps,route,pcm_channels,pcm_values_per_input,implementation
+Laptop,MSN4,music,SNAC,4,44100,2.583984,OV NPU FP16,1,49152,snac_44khz_decoder_4cb_fp16.onnx
+Phone,MSN4,music,SNAC,4,44100,2.583984,HTP (rev.),1,49152,snac4_square.onnx
+Laptop,MD4,music,DAC,4,44100,3.445,OV GPU (mixed),1,44544,dac_44khz_decoder_4cb_fp16.onnx
+Phone,MD4,music,DAC,4,44100,3.445,HTP (rev.),1,44544,dac4_square.onnx
+Laptop,ME2,music,EnCodec,2,48000,3.0,OV NPU FP16,2,96000,encodec_48khz_decoder_2cb_fp16.onnx
+Phone,ME2,music,EnCodec,2,48000,3.0,HTP (partial),2,96000,encodec_48khz_decoder_2cb_scan.onnx
+Laptop,MA48,music,AAC-LC,0,44100,48.0,FFmpeg CPU,1,44100,aac
+Phone,MA48,music,AAC-LC,0,44100,48.0,MediaCodec CPU,1,44100,c2.android.aac.decoder
+Laptop,MO16,music,Opus,0,48000,16.0,libopus CPU,1,48000,opuslib
+Phone,MO16,music,Opus,0,48000,16.0,MediaCodec CPU,1,48000,c2.android.opus.decoder
+Laptop,SD6,speech,DAC,8,24000,6.0,OV GPU (mixed),1,24000,dac_24khz_decoder_8cb_fp16.onnx
+Phone,SD6,speech,DAC,8,24000,6.0,HTP (rev.),1,23992,dac_square_24khz_decoder_8cb.onnx
+Laptop,SE6,speech,EnCodec,8,24000,6.0,OV NPU FP16,1,24000,encodec_24khz_decoder_8cb_fp16.onnx
+Phone,SE6,speech,EnCodec,8,24000,6.0,HTP (partial),1,24000,encodec_24khz_decoder_8cb.onnx
+Laptop,SH3,speech,HILCodec,4,24000,3.0,OV NPU FP16,1,24000,hilcodec_hil_speech_24khz_decoder_4cb_fp16.onnx
+Phone,SH3,speech,HILCodec,4,24000,3.0,HTP,1,24000,hilcodec_hil_speech_24khz_decoder_4cb.onnx
+Laptop,SA16,speech,AAC-LC,0,24000,16.0,FFmpeg CPU,1,24000,aac
+Phone,SA16,speech,AAC-LC,0,24000,16.0,MediaCodec CPU,1,24000,c2.android.aac.decoder
+Laptop,ME8,music,EnCodec,8,48000,12.0,OV NPU FP16,2,96000,encodec_48khz_decoder_8cb_fp16.onnx
+Phone,ME8,music,EnCodec,8,48000,12.0,HTP (partial),2,96000,encodec_48khz_decoder_8cb_scan.onnx
+Laptop,MA12,music,AAC-LC,0,48000,12.0,FFmpeg CPU,1,48000,aac
+Phone,MA12,music,AAC-LC,0,48000,12.0,MediaCodec CPU,1,48000,c2.android.aac.decoder
+Laptop,MO12,music,Opus,0,48000,12.0,libopus CPU,1,48000,opuslib
+Phone,MO12,music,Opus,0,48000,12.0,MediaCodec CPU,1,48000,c2.android.opus.decoder
+Laptop,ME16,music,EnCodec,16,48000,24.0,OV NPU FP16,2,96000,encodec_48khz_decoder_16cb_fp16.onnx
+Phone,ME16,music,EnCodec,16,48000,24.0,HTP (partial),2,96000,encodec_48khz_decoder_16cb_scan.onnx
+Laptop,MA24,music,AAC-LC,0,48000,24.0,FFmpeg CPU,1,48000,aac
+Phone,MA24,music,AAC-LC,0,48000,24.0,MediaCodec CPU,1,48000,c2.android.aac.decoder
+Laptop,MO24,music,Opus,0,48000,24.0,libopus CPU,1,48000,opuslib
+Phone,MO24,music,Opus,0,48000,24.0,MediaCodec CPU,1,48000,c2.android.opus.decoder
+Laptop,SD3,speech,DAC,4,24000,3.0,OV GPU (mixed),1,24000,dac_24khz_decoder_4cb_fp16.onnx
+Phone,SD3,speech,DAC,4,24000,3.0,HTP (rev.),1,23992,dac_square_24khz_decoder_4cb.onnx
+Laptop,SE3,speech,EnCodec,4,24000,3.0,OV NPU FP16,1,24000,encodec_24khz_decoder_4cb_fp16.onnx
+Phone,SE3,speech,EnCodec,4,24000,3.0,HTP (partial),1,24000,encodec_24khz_decoder_4cb.onnx
+Laptop,SH6,speech,HILCodec,8,24000,6.0,OV NPU FP16,1,24000,hilcodec_hil_speech_24khz_decoder_8cb_fp16.onnx
+Phone,SH6,speech,HILCodec,8,24000,6.0,HTP,1,24000,hilcodec_hil_speech_24khz_decoder_8cb.onnx
+Laptop,SD12,speech,DAC,16,24000,12.0,OV GPU (mixed),1,24000,dac_24khz_decoder_16cb_fp16.onnx
+Phone,SD12,speech,DAC,16,24000,12.0,HTP (rev.),1,23992,dac_square_24khz_decoder_16cb.onnx
+Laptop,SE12,speech,EnCodec,16,24000,12.0,OV NPU FP16,1,24000,encodec_24khz_decoder_16cb_fp16.onnx
+Phone,SE12,speech,EnCodec,16,24000,12.0,HTP (partial),1,24000,encodec_24khz_decoder_16cb.onnx
+Laptop,SA12,speech,AAC-LC,0,24000,12.0,FFmpeg CPU,1,24000,aac
+Phone,SA12,speech,AAC-LC,0,24000,12.0,MediaCodec CPU,1,24000,c2.android.aac.decoder
+Laptop,SO12,speech,Opus,0,24000,12.0,libopus CPU,1,24000,opuslib
+Phone,SO12,speech,Opus,0,24000,12.0,MediaCodec CPU,1,24000,c2.android.opus.decoder
+Laptop,SD24,speech,DAC,32,24000,24.0,OV GPU (mixed),1,24000,dac_24khz_decoder_32cb_fp16.onnx
+Phone,SD24,speech,DAC,32,24000,24.0,HTP (rev.),1,23992,dac_square_24khz_decoder_32cb.onnx
+Laptop,SE24,speech,EnCodec,32,24000,24.0,OV NPU FP16,1,24000,encodec_24khz_decoder_32cb_fp16.onnx
+Phone,SE24,speech,EnCodec,32,24000,24.0,HTP (partial),1,24000,encodec_24khz_decoder_32cb_cpu1.onnx
+Laptop,SA24,speech,AAC-LC,0,24000,24.0,FFmpeg CPU,1,24000,aac
+Phone,SA24,speech,AAC-LC,0,24000,24.0,MediaCodec CPU,1,24000,c2.android.aac.decoder
+Laptop,SO24,speech,Opus,0,24000,24.0,libopus CPU,1,24000,opuslib
+Phone,SO24,speech,Opus,0,24000,24.0,MediaCodec CPU,1,24000,c2.android.opus.decoder

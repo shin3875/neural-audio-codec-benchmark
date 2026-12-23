@@ -1,0 +1,8 @@
+Parameter,Laptop,Phone
+Warm-up iterations,300,30
+Probe iterations,100,150
+Probe cooldown,20 s,30 s
+Idle cooldown,180 s,240 s
+Idle-baseline duration,180 s,240 s
+Base measured iterations,3000,300
+Minimum measured window,120 s,180 s

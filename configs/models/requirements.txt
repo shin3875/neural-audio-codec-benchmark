@@ -1,0 +1,17 @@
+numpy==1.26.4
+scipy==1.17.1
+soundfile==0.13.1
+torch==2.10.0
+torchaudio==2.10.0
+transformers==5.2.0
+huggingface_hub==1.4.1
+onnx==1.20.1
+onnxscript==0.6.2
+onnxruntime==1.24.2
+openvino==2026.0.0
+onnxconverter-common==1.16.0
+snac==1.2.1
+einops==0.8.2
+tqdm==4.67.3
+safetensors==0.7.0
+protobuf==6.33.5
